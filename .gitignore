@@ -1,0 +1,14 @@
+ability_task/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Task2/project/data/activity.log
+Task2/practical_tasks/students.txt
